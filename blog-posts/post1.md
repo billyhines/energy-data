@@ -1,4 +1,4 @@
-# Measure Twice, Cut Once
+# Measure Twice, Split Once
 
 ## Introduction
 
